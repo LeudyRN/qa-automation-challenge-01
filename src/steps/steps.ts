@@ -1,0 +1,14 @@
+import {Given,When,Then} from '@cucumber/cucumber';
+import {TestWorld} from '../support/world';
+import {LoginPage} from '../pages/LoginPage';
+import {BooksPage} from '../pages/BooksPage';
+Given('que estoy en la página de login',async function(this:TestWorld){await new LoginPage(this.page).open(this.base);});
+When('ingreso las credenciales válidas configuradas',async function(this:TestWorld){const {QA_USERNAME,QA_PASSWORD}=process.env;if(!QA_USERNAME||!QA_PASSWORD) throw new Error('Configurar QA_USERNAME y QA_PASSWORD en .env');await new LoginPage(this.page).login(QA_USERNAME,QA_PASSWORD);});
+Then('se muestra mi usuario autenticado',async function(this:TestWorld){await new LoginPage(this.page).expectAuthenticated(process.env.QA_USERNAME!);});
+When('ingreso credenciales inválidas',async function(this:TestWorld){await new LoginPage(this.page).login('invalid-qa-'+Date.now(),'Invalid123!');});
+Then('se muestra el mensaje de credenciales inválidas',async function(this:TestWorld){await new LoginPage(this.page).expectInvalid();});
+Given('que estoy en el catálogo de libros',async function(this:TestWorld){await new BooksPage(this.page).open(this.base);});
+When('busco la palabra clave existente configurada',async function(this:TestWorld){await new BooksPage(this.page).search(this.keyword);});
+Then('los títulos encontrados contienen la palabra clave',async function(this:TestWorld){await new BooksPage(this.page).expectMatches(this.keyword);});
+When('busco una palabra clave inexistente',async function(this:TestWorld){await new BooksPage(this.page).search('zz-no-book-'+Date.now());});
+Then('no se muestran títulos de libros',async function(this:TestWorld){await new BooksPage(this.page).expectEmpty();});

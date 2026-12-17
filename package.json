@@ -1,0 +1,1 @@
+{"name":"qa-automation-challenge-01","version":"1.0.0","private":true,"scripts":{"test":"node run.cjs","typecheck":"tsc --noEmit"},"devDependencies":{"@cucumber/cucumber":"^11.3.0","@playwright/test":"^1.51.1","typescript":"^5.8.2","ts-node":"^10.9.2","dotenv":"^16.4.7","@types/node":"^22.0.0"}}

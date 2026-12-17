@@ -1,0 +1,3 @@
+# Factibilidad de New User
+
+La navegación al formulario y las validaciones de campos son candidatas a automatización. El registro completo depende de la disponibilidad del sitio, datos únicos, políticas de contraseña y posibles controles CAPTCHA. Si se confirma CAPTCHA en el ambiente, no se recomienda automatizar su resolución: se requiere un ambiente autorizado con claves de prueba o una estrategia de aprovisionamiento de usuarios aprobada. En el sitio público se recomienda registro manual previo y automatizar el login con ese usuario. No se ha inspeccionado el formulario en vivo; la presencia del CAPTCHA debe verificarse y documentarse con evidencia. Evitar creación masiva de cuentas y credenciales en el repositorio.
