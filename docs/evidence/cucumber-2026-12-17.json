@@ -1,0 +1,334 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "búsqueda-de-libros;buscar-un-libro-existente",
+        "keyword": "Escenario",
+        "line": 5,
+        "name": "Buscar un libro existente",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 169956200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 6,
+            "name": "que estoy en el catálogo de libros",
+            "match": {
+              "location": "src\\steps\\steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1665151000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 7,
+            "name": "busco la palabra clave existente configurada",
+            "match": {
+              "location": "src\\steps\\steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11074499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 8,
+            "name": "se muestra al menos un libro y todos los títulos contienen la palabra clave",
+            "match": {
+              "location": "src\\steps\\steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17706200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 48099499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@books",
+            "line": 2
+          },
+          {
+            "name": "@BUS-01",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "búsqueda-de-libros;buscar-un-libro-inexistente",
+        "keyword": "Escenario",
+        "line": 11,
+        "name": "Buscar un libro inexistente",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 129298499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 12,
+            "name": "que estoy en el catálogo de libros",
+            "match": {
+              "location": "src\\steps\\steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1761278599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 13,
+            "name": "busco una palabra clave inexistente",
+            "match": {
+              "location": "src\\steps\\steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8366700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 14,
+            "name": "la tabla del catálogo queda sin filas de resultados",
+            "match": {
+              "location": "src\\steps\\steps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4369599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 37755200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@books",
+            "line": 2
+          },
+          {
+            "name": "@BUS-02",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "búsqueda-de-libros",
+    "line": 3,
+    "keyword": "Característica",
+    "name": "Búsqueda de libros",
+    "tags": [
+      {
+        "name": "@books",
+        "line": 2
+      }
+    ],
+    "uri": "features\\books.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "autenticación-de-usuarios;inicio-de-sesión-exitoso",
+        "keyword": "Escenario",
+        "line": 5,
+        "name": "Inicio de sesión exitoso",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 120839100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 6,
+            "name": "que estoy en la página de login",
+            "match": {
+              "location": "src\\steps\\steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1401577500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 7,
+            "name": "ingreso las credenciales válidas configuradas",
+            "match": {
+              "location": "src\\steps\\steps.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92883400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 8,
+            "name": "mi perfil muestra el usuario autenticado y el botón de cerrar sesión",
+            "match": {
+              "location": "src\\steps\\steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1396277100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 39662899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login",
+            "line": 2
+          },
+          {
+            "name": "@AUT-01",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "autenticación-de-usuarios;inicio-de-sesión-fallido",
+        "keyword": "Escenario",
+        "line": 11,
+        "name": "Inicio de sesión fallido",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 122375099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 12,
+            "name": "que estoy en la página de login",
+            "match": {
+              "location": "src\\steps\\steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1398099500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Cuando ",
+            "line": 13,
+            "name": "ingreso credenciales inválidas",
+            "match": {
+              "location": "src\\steps\\steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92043300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Entonces ",
+            "line": 14,
+            "name": "permanezco en login y veo el mensaje de credenciales inválidas",
+            "match": {
+              "location": "src\\steps\\steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1443553100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 40190600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login",
+            "line": 2
+          },
+          {
+            "name": "@AUT-02",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "autenticación-de-usuarios",
+    "line": 3,
+    "keyword": "Característica",
+    "name": "Autenticación de usuarios",
+    "tags": [
+      {
+        "name": "@login",
+        "line": 2
+      }
+    ],
+    "uri": "features\\login.feature"
+  }
+]
